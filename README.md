@@ -5,11 +5,12 @@
 | Informasi Produk | Detail |
 |---|---|
 | **Nama Produk** | CKVL Recovery |
-| **Versi Publik** | **v1** (`1.0.0.0`) |
+| **Versi Publik** | **v1** |
 | **Jenis Rilis** | First Public Release (Distribusi Publik) |
 | **Platform** | Windows 10 / Windows 11 (x64) |
 | **Installer Resmi** | `CKVL-Recovery-Setup.exe` |
 | **Lisensi** | CKVL Key (Offline Ed25519, 1 Key = 1 Perangkat) |
+| **Bot Telegram Resmi** | [@CKVLRecoveryBot](https://t.me/CKVLRecoveryBot) (`https://t.me/CKVLRecoveryBot`) |
 
 ---
 
@@ -117,7 +118,7 @@ Ketentuan penting CKVL Key:
 
 ---
 
-## 9. Harga Resmi CKVL Key
+## 9. Harga Resmi CKVL Key & Cara Pembelian
 
 ### Harga Early Access (Periode: 7 Hari)
 
@@ -137,6 +138,13 @@ Ketentuan penting CKVL Key:
 | **1 Tahun** | Rp309.000 |
 | **Permanen** | Rp1.899.000 |
 
+### Cara Pembelian Resmi
+Pembelian dan pengiriman **CKVL Key** dilakukan secara resmi melalui bot Telegram **[@CKVLRecoveryBot](https://t.me/CKVLRecoveryBot)**:
+1. Buka **[@CKVLRecoveryBot](https://t.me/CKVLRecoveryBot)** lalu pilih bahasa dan menu **Harga dan Lisensi**.
+2. Pilih paket yang diinginkan dan konfirmasi pesanan Anda.
+3. Lakukan pembayaran via **QRIS** sesuai nominal aktif, lalu kirim foto/screenshot bukti transfer ke chat bot.
+4. Setelah pembayaran diverifikasi secara **manual oleh admin**, kode **`CKVL2-...`** akan dikirim langsung kepada Anda melalui bot tersebut.
+
 ---
 
 ## 10. Ketentuan Update
@@ -146,7 +154,15 @@ Ketentuan penting CKVL Key:
 
 ---
 
-## 11. Disclaimer & Batasan Recovery
+## 11. Dukungan & Kontak Resmi
+
+Untuk informasi produk terbaru, daftar harga aktif, FAQ dwibahasa (Indonesia/English), pembelian **CKVL Key**, bantuan aktivasi, maupun bantuan langsung dari admin, silakan hubungi bot Telegram resmi:
+
+- **Bot Telegram Resmi:** [@CKVLRecoveryBot](https://t.me/CKVLRecoveryBot) (`https://t.me/CKVLRecoveryBot`)
+
+---
+
+## 12. Disclaimer & Batasan Recovery
 
 - **Tidak ada software pemulihan data di dunia yang dapat menjamin 100% keberhasilan pemulihan.** Tingkat keberhasilan sangat bergantung pada kondisi fisik media penyimpanan, status *TRIM* pada SSD, dan apakah sektor bekas file telah tertimpa oleh data baru.
 - **Selalu simpan hasil pemulihan ke drive yang BERBEDA** dari disk sumber yang sedang dipindai. Menyimpan ke drive yang sama berisiko menimpa file lain yang belum dipulihkan.
